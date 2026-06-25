@@ -1,0 +1,9 @@
+services:
+  culture-shield:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./culture_shield.db:/app/culture_shield.db

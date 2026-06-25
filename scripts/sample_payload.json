@@ -1,0 +1,14 @@
+{
+  "events": [
+    {"source":"slack","channel":"eng-public","author_id":"mgr-1","recipient_id":"dev-1","manager_id":"mgr-1","team":"engineering","text":"This is unacceptable. Fix this now, no excuses.","created_at":"2026-06-24T22:15:00+05:30"},
+    {"source":"slack","channel":"eng-public","author_id":"dev-1","team":"engineering","text":"I can take the API task, but I need clearer scope before EOD.","created_at":"2026-06-24T22:40:00+05:30"},
+    {"source":"jira","channel":"ENG-142","author_id":"mgr-1","recipient_id":"dev-2","manager_id":"mgr-1","team":"engineering","text":"We discussed this. This is basic. Why is it late again?","created_at":"2026-06-24T23:05:00+05:30"},
+    {"source":"slack","channel":"eng-public","author_id":"dev-3","team":"engineering","text":"Thanks for clarifying. Good catch on the migration risk.","created_at":"2026-06-24T11:05:00+05:30"},
+    {"source":"teams","channel":"eng-public","author_id":"mgr-1","recipient_id":"dev-1","manager_id":"mgr-1","team":"engineering","text":"Obviously this should have been done already. Read the docs.","created_at":"2026-06-25T00:12:00+05:30"},
+    {"source":"slack","channel":"eng-public","author_id":"dev-2","team":"engineering","text":"I am overwhelmed with the weekend release and on-call fire.","created_at":"2026-06-25T00:20:00+05:30"},
+    {"source":"asana","channel":"launch-plan","author_id":"mgr-1","recipient_id":"dev-2","manager_id":"mgr-1","team":"engineering","text":"Blocked because of you. ASAP means ASAP.","created_at":"2026-06-25T21:45:00+05:30"},
+    {"source":"slack","channel":"eng-public","author_id":"dev-4","team":"engineering","text":"Can we move one non-critical ticket out of this sprint?","created_at":"2026-06-25T10:15:00+05:30"},
+    {"source":"jira","channel":"ENG-188","author_id":"mgr-1","recipient_id":"dev-2","manager_id":"mgr-1","team":"engineering","text":"Whatever, just do it tonight.","created_at":"2026-06-25T22:03:00+05:30"},
+    {"source":"slack","channel":"eng-public","author_id":"dev-3","team":"engineering","text":"Appreciate the help. The rollback plan looks reasonable.","created_at":"2026-06-25T12:00:00+05:30"}
+  ]
+}
